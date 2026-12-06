@@ -1,4 +1,5 @@
 <img width="1280" height="800" alt="Day1" src="https://github.com/user-attachments/assets/110b8ff1-e0aa-4cf0-84d2-b55c2a600798" />
+
 # Linux Learning Journal
 
 ## Day 1 - Linux Basics
