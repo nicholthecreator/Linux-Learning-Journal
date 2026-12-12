@@ -15,12 +15,13 @@ Understand Linux user administration and access control.
 - chown
 
 ### Concepts Learnt
--root user
--standard user
--groups
--File ownership
--Permissions
--rwx model
+
+- root user
+- standard user
+- groups
+- File ownership
+- Permissions
+- rwx model
 
 #### Permission Example
 
