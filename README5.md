@@ -1,6 +1,6 @@
 # Linux Learning Journal
 
-## Day 2 - Users, Groups & Permissions
+## Day 4 - Users, Groups & Permissions
 
 ### Objective
 Understand Linux user administration and access control.
