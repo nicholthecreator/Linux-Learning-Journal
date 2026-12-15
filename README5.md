@@ -127,6 +127,13 @@ I learnt how to run processes in the background, identify their PIDs, and termin
 ### Reflection
 Today's lesson gave me an insight on how Linux runs programs and services behind the scene. I particularly enjoyed learning about process management because it showed me how much control an administrator has over running applications. Working with the sleep command was interesting, especially when I discovered how to identify, pause, resume, and terminate processes. I became familiar with monitoring system resources and checking logs, which helped me understand how administrators investigate problems and keep servers running smoothly.
 
+<img width="1280" height="800" alt="day 4" src="https://github.com/user-attachments/assets/087aecee-1fea-49b3-9137-71dcf864af10" />
+<img width="1280" height="800" alt="day 4 5" src="https://github.com/user-attachments/assets/53da5ed5-853c-469f-98a8-52e01d4e8adf" />
+<img width="1280" height="800" alt="day 4 4" src="https://github.com/user-attachments/assets/78dcba25-fdee-4c5d-b17f-adf8e697735b" />
+<img width="1280" height="800" alt="day 4 2" src="https://github.com/user-attachments/assets/3f15ff8a-eef0-4abc-84df-02b8067669d7" />
+<img width="1280" height="800" alt="day 4 1" src="https://github.com/user-attachments/assets/4e538ba3-26ad-4d27-8091-73d434abef57" />
+
+
 
  
 
