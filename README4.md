@@ -1,6 +1,6 @@
 # Linux Learning Journal
 
-## Day 2 - Linux Networking, DNS & SSH
+## Day 3 - Linux Networking, DNS & SSH
 
 ### Objective
 
