@@ -42,5 +42,13 @@ These commands helped me understand how to identify running processes and inspec
 
 **pgrep -a sleep** </br>
 
-
+### System Monitoring
+System monitoring helps administrators to understand how resources are being used and identify potential performance problems.</br>
+I practised using:</br>
+- htop
+- free -h
+- df -h
+- lscpu
+- uptime
+- 
 
