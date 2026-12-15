@@ -28,5 +28,19 @@ The aim of this was to understand how Linux manages running processes and backgr
 |kill PID| Sends a termination signal to a process.|
 |pgrep -a sleep| Finds processes matching sleeps and shows their PIDs.|
 |uptime| Shows system uptime and load averages.|
-|du -sh *| Shows the disk usage of items in the current directory.\
+|du -sh *| Shows the disk usage of items in the current directory.|
+
+### Concepts Learnt
+#### Process Management
+A process is a running instance of a process. Linux assigns each process a unique process ID (PID), which allows the operating system to identify and manage it. </br>
+I explored the process management using: </br>
+- ps
+- ps aux
+- ps aux | grep ssh
+
+These commands helped me understand how to identify running processes and inspect their information. I also learnt how to locate processes using:</br>
+
+**pgrep -a sleep** </br>
+
+
 
