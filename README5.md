@@ -15,8 +15,18 @@ The aim of this was to understand how Linux manages running processes and backgr
 |free -h |Displays memory usage in a readable formatt.|
 |df -h |Shows filesystem disk usage and available space.|
 |lscpu |Displays processor information.|
-|systemctl status SSH|Checks SSH service status.|
-|systemctl start SSH| Starts the SSH service.|
-|systemctl stop SSH| Stops the SSH service.|
-|systemctl restart SSH| Restarts the SSH service.|
+|systemctl status ssh|Checks SSH service status.|
+|systemctl start ssh| Starts the SSH service.|
+|systemctl stop ssh| Stops the SSH service.|
+|systemctl restart ssh| Restarts the SSH service.|
+|systemctl is-active ssh| Checks whether the SSH service is active.|
+|systemctl is-enabled ssh| Checks if SSH is enabled at startup.|
+|journalctl| Displays system's journal logs.|
+|journalctl -n 20| Displays 20 most recent journal entries.|
+|journalctl -f| Displays journal entries in real time.|
+|journalctl -u ssh| Displays logs associated with SSH.|
+|kill PID| Sends a termination signal to a process.|
+|pgrep -a sleep| Finds processes matching sleeps and shows their PIDs.|
+|uptime| Shows system uptime and load averages.|
+|du -sh *| Shows the disk usage of items in the current directory.\
 
