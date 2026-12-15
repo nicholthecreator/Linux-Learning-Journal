@@ -42,7 +42,7 @@ These commands helped me understand how to identify running processes and inspec
 
 **pgrep -a sleep** </br>
 
-### System Monitoring
+#### System Monitoring
 System monitoring helps administrators to understand how resources are being used and identify potential performance problems.</br>
 I practised using:</br>
 - htop
@@ -50,5 +50,63 @@ I practised using:</br>
 - df -h
 - lscpu
 - uptime
-- 
+
+These commands provide information about CPU activity, memory usage, available storage, and system uptime. I learnt that monitoring these resources when investigating slow or unresponsive systems.
+
+#### Service Management
+Linux uses systemd top manage many background services. I explored how to check and control these services using *systemctl*. </br>
+
+Examples: </br>
+- systemctl status ssh
+- sudo systemctl start ssh
+- sudo systemctl stop ssh
+- sudo systemctl restart ssh
+
+I also learnt the difference between checking whether a service is running and checking whether its starts automatically. </br>
+
+systemctl is-active ssh </br>
+systemctl is-enabled ssh </br>
+
+First command checks the current service state, while the second checks whether it starts automatically.
+
+#### System Logs
+Logs record system events and provide information that can help administrators investigate errors and unusual activities. I explored logs using: </br>
+- journalctl
+- journalctl -n 20
+- journalctl -f
+- journalctl -u ssh
+
+These commands introduced me to viewing historical events, observing new log entries, and investigating activities related to specific services.
+
+#### Process IDs and Job Control
+Every running process has a unique Process ID (PID).
+I practised creating a temporary process using: </br>
+
+**sleep 500**</br>
+
+I learnt that this command creates a process that waits 500 seconds without producing any output.</br>
+To identify process:</br>
+
+**pgrep -a sleep**
+
+To terminate it:</br>
+
+**kill PID**
+
+I also learnt how to pause and resume processes using:</br>
+
+Ctrl + Z - Suspends the foreground processes.</br>
+jobs - Displays jobs managed by the current shell.</br>
+bg - Resumes a suspended job in the background.</br>
+fg - Brings a job into the foreground. </br>
+
+
+
+
+
+
+
+
+
+
 
