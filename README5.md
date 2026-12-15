@@ -100,6 +100,35 @@ jobs - Displays jobs managed by the current shell.</br>
 bg - Resumes a suspended job in the background.</br>
 fg - Brings a job into the foreground. </br>
 
+### Practical Exercises
+During this lesson I practised:</br>
+
+- Viewing and identifying running processes.
+- Monitoring CPU, memory, and disk usage.
+- Checking SSH service status.
+- Starting, stopping, and restarting services.
+- Checking whether services are enabled at startup.
+- Viewing system logs using journalctl.
+- Creating temporary processes using sleep.
+- Identifying processes by their PIDs.
+- Terminating processes using kill.
+- Exploring background jobs and process control.
+
+### Challenges encoountered
+
+One interesting challenge occurred when I executed: </br>
+
+**sleep 500** </br>
+
+The terminal appeared unresponsive because the command produced no output. Initially, I was unsure what was happening. After exploring how the command works, I understood the the process was simply waiting for the specified duration.</br>
+
+I learnt how to run processes in the background, identify their PIDs, and terminate them when necessary. This process helped me understand the difference between a process that is running normally and a terminal that appears inactive.
+
+### Reflection
+Today's lesson gave an insight on how Linux runs programs and services behind the scene. I particularly enjoyed learning about process management because it showed me how much control an administrator has over running applications. Working with the sleep command was interesting, especially when I discovered how to identify, pause, resume, and terminate processes. I became familiar with monitoring system resources and checking logs, which helped me understand how administrators investigate problems and keep servers running smoothly.
+
+
+ 
 
 
 
