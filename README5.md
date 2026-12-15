@@ -114,7 +114,7 @@ During this lesson I practised:</br>
 - Terminating processes using kill.
 - Exploring background jobs and process control.
 
-### Challenges encoountered
+### Challenges encountered
 
 One interesting challenge occurred when I executed: </br>
 
@@ -125,7 +125,7 @@ The terminal appeared unresponsive because the command produced no output. Initi
 I learnt how to run processes in the background, identify their PIDs, and terminate them when necessary. This process helped me understand the difference between a process that is running normally and a terminal that appears inactive.
 
 ### Reflection
-Today's lesson gave an insight on how Linux runs programs and services behind the scene. I particularly enjoyed learning about process management because it showed me how much control an administrator has over running applications. Working with the sleep command was interesting, especially when I discovered how to identify, pause, resume, and terminate processes. I became familiar with monitoring system resources and checking logs, which helped me understand how administrators investigate problems and keep servers running smoothly.
+Today's lesson gave me an insight on how Linux runs programs and services behind the scene. I particularly enjoyed learning about process management because it showed me how much control an administrator has over running applications. Working with the sleep command was interesting, especially when I discovered how to identify, pause, resume, and terminate processes. I became familiar with monitoring system resources and checking logs, which helped me understand how administrators investigate problems and keep servers running smoothly.
 
 
  
