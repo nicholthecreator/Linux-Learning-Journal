@@ -34,47 +34,59 @@ The aim of this was to understand how Linux manages running processes and backgr
 #### Process Management
 A process is a running instance of a process. Linux assigns each process a unique process ID (PID), which allows the operating system to identify and manage it. </br>
 I explored the process management using: </br>
-- ps
-- ps aux
-- ps aux | grep ssh
+```bash
+ps
+ps aux
+ps aux | grep ssh
+```
 
 These commands helped me understand how to identify running processes and inspect their information. I also learnt how to locate processes using:</br>
-
-**pgrep -a sleep** </br>
+```bash
+pgrep -a sleep
+```
 
 #### System Monitoring
 System monitoring helps administrators to understand how resources are being used and identify potential performance problems.</br>
 I practised using:</br>
-- htop
-- free -h
-- df -h
-- lscpu
-- uptime
+```bash
+htop
+free -h
+df -h
+lscpu
+uptime
+```
 
 These commands provide information about CPU activity, memory usage, available storage, and system uptime. I learnt that monitoring these resources when investigating slow or unresponsive systems.
 
 #### Service Management
-Linux uses systemd top manage many background services. I explored how to check and control these services using *systemctl*. </br>
+Linux uses systemd top manage many background services. I explored how to check and control these services using `systemctl`. </br>
 
 Examples: </br>
-- systemctl status ssh
-- sudo systemctl start ssh
-- sudo systemctl stop ssh
-- sudo systemctl restart ssh
+```bash
+systemctl status ssh
+sudo systemctl start ssh
+sudo systemctl stop ssh
+sudo systemctl restart ssh
+```
 
 I also learnt the difference between checking whether a service is running and checking whether its starts automatically. </br>
 
-systemctl is-active ssh </br>
-systemctl is-enabled ssh </br>
+```bash
+systemctl is-active ssh 
+systemctl is-enabled ssh
+```
 
 First command checks the current service state, while the second checks whether it starts automatically.
 
 #### System Logs
 Logs record system events and provide information that can help administrators investigate errors and unusual activities. I explored logs using: </br>
-- journalctl
-- journalctl -n 20
-- journalctl -f
-- journalctl -u ssh
+
+```bash
+journalctl
+journalctl -n 20
+journalctl -f
+journalctl -u ssh
+```
 
 These commands introduced me to viewing historical events, observing new log entries, and investigating activities related to specific services.
 
@@ -82,23 +94,27 @@ These commands introduced me to viewing historical events, observing new log ent
 Every running process has a unique Process ID (PID).
 I practised creating a temporary process using: </br>
 
-**sleep 500**</br>
+```bash
+sleep 500
+```
 
 I learnt that this command creates a process that waits 500 seconds without producing any output.</br>
 To identify process:</br>
-
-**pgrep -a sleep**
-
+```bash
+pgrep -a sleep
+```
 To terminate it:</br>
-
-**kill PID**
+```bash
+kill PID
+```
 
 I also learnt how to pause and resume processes using:</br>
-
-Ctrl + Z - Suspends the foreground processes.</br>
-jobs - Displays jobs managed by the current shell.</br>
-bg - Resumes a suspended job in the background.</br>
-fg - Brings a job into the foreground. </br>
+```bash
+Ctrl + Z - Suspends the foreground processes.
+jobs - Displays jobs managed by the current shell.
+bg - Resumes a suspended job in the background.
+fg - Brings a job into the foreground.
+```
 
 ### Practical Exercises
 During this lesson I practised:</br>
@@ -117,8 +133,9 @@ During this lesson I practised:</br>
 ### Challenges encountered
 
 One interesting challenge occurred when I executed: </br>
-
-**sleep 500** </br>
+```bash
+sleep 500
+```
 
 The terminal appeared unresponsive because the command produced no output. Initially, I was unsure what was happening. After exploring how the command works, I understood the the process was simply waiting for the specified duration.</br>
 
