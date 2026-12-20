@@ -3,14 +3,14 @@
 ## Day 5 - Linux Package Management, Software Installation & Repositories
 
 ### Objective
-This lesson was about understanding how Linux manages software packages, how applicatons are installed and removed, and how repositories provide access to software. I also explored how to update installed packages, verify installations, and maintaina  Linux system.
+This lesson was about understanding how Linux manages software packages, how applicatons are installed and removed, and how repositories provide access to software. I also explored how to update installed packages, verify installations, and maintain a  Linux system.
 
 ### Commands Practised
 | Command | Purpose|
 | -------| --------|
 |sudo apt update| Refreshes the package information from configured repositories.|
 |sudo apt upgrade| Installs available upgrades for installed packages.|
-|apt search git|Searches for availabke software packages.|
+|apt search git|Searches for available software packages.|
 |apt show git|Shows detailed information about a package.|
 |sudo apt install tree|Installs the tree package.|
 |which tree| Shows the location of the tree executable.|
@@ -88,7 +88,7 @@ I explored how to remove installed applications using:
 ```bash
 sudo apt remove cowsay
 ```
-I also leanrt:
+I also learnt:
 ```bash
 sudo apt purge cowsay
 ```
@@ -133,18 +133,18 @@ I learnt that keeping software updated is an important part of maintaining a sec
 During this lesson I practised:
 - Refreshing package information using APT.
 - Upgrading installed software.
-- Searching for available packges.
+- Searching for available packages.
 - Viewing packages descriptions and dependencies.
 - Installing software using the terminal.
 - Verifying installed applications.
 - Removing unneccessary software.
 - Exploring Ubuntu software repositories.
 - Checking available package upgrades.
-- Reviewing package management hisotry.
+- Reviewing package management history.
 - Experimenting with different cowsay characters.
 
 ### Reflection
-Today's lesson helped me understand how software is installed and managed in Linux. I found it interesting that Ubuntu uses package managers and repositoriesto simplify tasks taht often require separate installers in other operating systems. Practising with commands such as `apt install`, `apt upgrade`, `apt remove`, and `apt upgrade` gave me a better understanding of how administrators maintain their systems. I particularly enjoyed experimenting with cowsay because it amde the lesson more engaging while allowing me to explore different command options. Now I feel more confident installing, updating, and managing software throught the Linux termianl.
+Today's lesson helped me understand how software is installed and managed in Linux. I found it interesting that Ubuntu uses package managers and repositories to simplify tasks that often require separate installers in other operating systems. Practising with commands such as `apt install`, `apt upgrade`, `apt remove`, and `apt upgrade` gave me a better understanding of how administrators maintain their systems. I particularly enjoyed experimenting with cowsay because it made the lesson more engaging while allowing me to explore different command options. Now I feel more confident installing, updating, and managing software through the Linux terminal.
 
 <img width="1280" height="800" alt="day5" src="https://github.com/user-attachments/assets/bfb26258-3a59-406c-933c-baadb4f21202" />
 <img width="1280" height="800" alt="day5 4" src="https://github.com/user-attachments/assets/93bf10a9-b39a-4aee-a3e1-4268976b2c75" />
