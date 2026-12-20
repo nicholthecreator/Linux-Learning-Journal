@@ -66,4 +66,95 @@ apt search git
 apt show git
 ```
 
-The `apt search` command searches available package information
+The `apt search` command searches available package information, while `apt show` displays details such as the package description, version, and dependencies.
+These commands help administrators understand what they are installing.
+
+#### Installing & Verifying Software
+I practised installing software using APT.</br>
+For example:
+```bash
+sudo apt install tree
+```
+After installation, I verified the executable using:
+```bash
+which tree
+tree --version
+```
+I also created a practise directory containing folders and files, then used `tree` to display its structure.
+This demonstrated how Linux applications can be installed and used directly from the terminal.
+
+#### Removing Software
+I explored how to remove installed applications using:
+```bash
+sudo apt remove cowsay
+```
+I also leanrt:
+```bash
+sudo apt purge cowsay
+```
+The main difference is that `remove` generally keeps package configuration files, while `purge` deletes package-managed configuration files.</br>
+
+This helped me understand how administrators manage software that is no longer required.
+
+#### Software Repositories
+Repositories are sources from which Ubuntu obtains software packages and updates.</br>
+I explored the system configured package sources using:
+```bash
+ls etc/apt/sources.list.d/
+```
+I learnt that Ubuntu uses configured repositories to make software installation and maintenance more convinient. Using trusted repositories also helps reduce risks related to downloading software from unknown sources.
+
+#### Package Dependencies
+Some application require additional packages to function correctly. These are called dependencies.</br>
+I explored package dependencies using:
+```bash
+apt show git
+```
+I learnt that APT can automatically identify and install required dependencies when installing software.
+
+#### Package Maintenance & Security
+I practised checking for available software upgrades using:
+```bash
+apt list --upgradable
+```
+I also explored package maintenance using:
+```bash
+sudo apt remove
+```
+Another useful command was:
+```bash
+cat /var/log/apt/history.log
+```
+This allowed me to explore the history of package installations, upgrades, and removals.</br>
+
+I learnt that keeping software updated is an important part of maintaining a secure Linux systems, although updates alone do not guarantee security.
+
+### Practical Exercises
+During this lesson I practised:
+- Refreshing package information using APT.
+- Upgrading installed software.
+- Searching for available packges.
+- Viewing packages descriptions and dependencies.
+- Installing software using the terminal.
+- Verifying installed applications.
+- Removing unneccessary software.
+- Exploring Ubuntu software repositories.
+- Checking available package upgrades.
+- Reviewing package management hisotry.
+- Experimenting with different cowsay characters.
+
+### Reflection
+Today's lesson helped me understand how software is installed and managed in Linux. I found it interesting that Ubuntu uses package managers and repositoriesto simplify tasks taht often require separate installers in other operating systems. Practising with commands such as `apt install`, `apt upgrade`, `apt remove`, and `apt upgrade` gave me a better understanding of how administrators maintain their systems. I particularly enjoyed experimenting with cowsay because it amde the lesson more engaging while allowing me to explore different command options. Now I feel more confident installing, updating, and managing software throught the Linux termianl.
+
+<img width="1280" height="800" alt="day5" src="https://github.com/user-attachments/assets/bfb26258-3a59-406c-933c-baadb4f21202" />
+<img width="1280" height="800" alt="day5 4" src="https://github.com/user-attachments/assets/93bf10a9-b39a-4aee-a3e1-4268976b2c75" />
+<img width="1280" height="800" alt="day5 3" src="https://github.com/user-attachments/assets/ec224111-c629-420d-9fd0-e0d69c44de53" />
+<img width="1280" height="800" alt="day5 2" src="https://github.com/user-attachments/assets/419580aa-086e-412e-86f5-17bad9411bda" />
+<img width="1280" height="800" alt="day5 1" src="https://github.com/user-attachments/assets/6a7dedd7-3471-406c-82d9-c3153b603c3a" />
+<img width="1280" height="800" alt="day 5 6" src="https://github.com/user-attachments/assets/419b1397-b214-4370-9307-58d665a957ba" />
+<img width="1280" height="800" alt="day 5 5" src="https://github.com/user-attachments/assets/23ae259b-070d-45a2-a058-43bb70bda613" />
+
+
+
+
+                                                                          
