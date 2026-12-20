@@ -26,3 +26,44 @@ This lesson was about understanding how Linux manages software packages, how app
 |apt policy openssh-server| Shows package versions and repository information.|
 |sudo apt autoremove| Removes automatically installed packages that are no longer required.|
 |cat /var/log/apt/history.log| Displays APT installation, removal, and upgrade history.|
+
+### Concepts Learnt
+
+#### Understanding Linux Packages
+
+A package is a collection of files used to install and manage software on a Linux system. Ubuntu uses the APT package management system to install, update, and remove software. </br>
+Some examples of packages I explored include:
+- tree
+- cowsay
+- curl
+- git
+- openssh-server
+
+I learnt that package managers simplify software installation by handling dependencies and obtaining packages from configured repositories.
+
+#### Updating & Upgrading Software
+
+I explored two important commands:
+```bash
+sudo apt update
+sudo apt upgrade
+```
+Although these commands are related, they perform different tasks.</br>
+
+**apt update**
+Refreshes the local package index so the system which package versions are available from its configured repositories.</br>
+
+**apt upgrade**
+Installs available upgrades for installed packages without removing existing packages. </br>
+
+This helped me understand why regularly checking for updates is important for system maintenance and security.
+
+#### Searching for Software
+Before installing applications, I learnt how to search for packages and and inspect their details.</br>
+Commands used:
+```bash
+apt search git
+apt show git
+```
+
+The `apt search` command searches available package information
